@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>SuperCars</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header fixed-top">
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand logo" href="#home">SUPERCARS</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#modelos">Modelos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+    <div class="container text-center">
+        <h1 class="hero-title">Velocidade & Potência</h1>
+        <h2 class="hero-subtitle">O mundo dos super carros</h2>
+        <p class="hero-text">
+            Explore os carros mais rápidos, luxuosos e tecnológicos do planeta.
+        </p>
+        <a href="#modelos" class="btn btn-car btn-lg">Ver Modelos</a>
+    </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre" class="section py-5">
+    <div class="container text-center">
+        <h2 class="section-title">Sobre</h2>
+        <p class="section-text">
+            SuperCars é um projeto dedicado aos apaixonados por velocidade,
+            design automotivo e inovação. Aqui você encontra os modelos mais
+            icônicos do mundo.
+        </p>
+    </div>
+</section>
+
+<!-- MODELOS -->
+<section id="modelos" class="section py-5">
+    <div class="container">
+        <h2 class="section-title text-center">Modelos Famosos</h2>
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card car-card">
+                    <img src="FERRARI-LaFerrari-4797_29.jpeg" class="card-img-top" alt="Ferrari">
+                    <div class="card-body">
+                        <h5 class="card-title">Ferrari</h5>
+                        <p class="card-text">Design italiano e desempenho extremo.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card car-card">
+                    <img src="R.jpg" class="card-img-top" alt="Lamborghini">
+                    <div class="card-body">
+                        <h5 class="card-title">Lamborghini</h5>
+                        <p class="card-text">Potência bruta e visual agressivo.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card car-card">
+                    <img src="2023-porsche-911-gt3-rs-201-1660575621.avif" class="card-img-top" alt="Porsche">
+                    <div class="card-body">
+                        <h5 class="card-title">Porsche</h5>
+                        <p class="card-text">Precisão alemã e tradição esportiva.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contato" class="footer text-center py-4">
+    <p>© 2025 SuperCars | Desenvolvido para amantes de carros</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

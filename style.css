@@ -1,0 +1,114 @@
+:root {
+    --preto: #0b0b0b;
+    --cinza: #1c1c1c;
+    --vermelho: #e10600;
+    --branco: #ffffff;
+    --fonte: 'Orbitron', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(180deg, var(--preto), var(--cinza));
+    color: var(--branco);
+    font-family: var(--fonte);
+}
+
+/* HEADER */
+.header {
+    background: rgba(0, 0, 0, 0.8);
+    border-bottom: 2px solid var(--vermelho);
+}
+
+.logo {
+    font-size: 2rem;
+    color: var(--vermelho);
+    letter-spacing: 3px;
+    text-shadow: 0 0 15px var(--vermelho);
+}
+
+/* HERO */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: url("./assets/bg-car.jpg") center/cover no-repeat;
+    position: relative;
+}
+
+.hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+}
+
+.hero * {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-title {
+    font-size: clamp(3rem, 7vw, 5rem);
+    color: var(--vermelho);
+}
+
+.hero-subtitle {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.hero-text {
+    max-width: 600px;
+    margin: 0 auto 2rem;
+}
+
+/* BOTÃO */
+.btn-car {
+    background: var(--vermelho);
+    color: var(--branco);
+    border-radius: 50px;
+    padding: 12px 40px;
+    transition: 0.3s;
+}
+
+.btn-car:hover {
+    background: #ff2a2a;
+    transform: scale(1.05);
+}
+
+/* SEÇÕES */
+.section-title {
+    color: var(--vermelho);
+    margin-bottom: 2rem;
+}
+
+.s
+/* CARDS */
+.car-card {
+    background: var(--white);
+    border: none;
+    transition: 0.3s;
+}
+
+.car-card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.car-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px rgba(225, 6, 0, 0.6);
+}
+
+/* FOOTER */
+.footer {
+    background: #000000;
+    border-top: 2px solid var(--vermelho);
+}
